@@ -1,260 +1,182 @@
-# OpenProperty
-### Transparency for Every Home
+# Contributing to OpenProperty
 
-**OpenProperty** is an open-source real estate transparency platform designed to bring clarity, ethics, and accountability to property transactions.  
+Thank you for your interest in contributing to **OpenProperty**.
 
-The platform empowers **buyers, renters, and sellers** by using AI-driven analysis, legal compliance awareness, and public records verification to ensure that every property transaction is informed, transparent, and fair.
+OpenProperty is an open-source platform dedicated to improving transparency, accountability, and fairness in real estate transactions. By combining community knowledge, AI-assisted analysis, and public records verification, the project aims to create the most comprehensive open property transparency system available.
 
-OpenProperty combines two primary applications:
-
-- **HouseLens** — Buyer and renter protection  
-- **TrustLens** — Seller transparency and preparation  
-
-Together they form a unified ecosystem that helps uncover risks, verify disclosures, and prepare complete property records.
+Contributions from developers, researchers, legal experts, real estate professionals, and open-data advocates are all welcome.
 
 ---
 
-# Mission
+# Code of Conduct
 
-Real estate transactions are among the largest financial decisions people make, yet property information is often incomplete, inconsistent, or difficult to verify.
+All contributors are expected to act respectfully and professionally.
 
-OpenProperty exists to:
+We value:
 
-- increase transparency in property transactions
-- protect buyers and renters from hidden risks
-- help sellers provide complete and trustworthy listings
-- provide tools that verify disclosures, permits, inspections, and compliance
-- create an open global knowledge base for property due diligence
+* respectful discussion
+* constructive feedback
+* inclusive collaboration
+* transparency in decision-making
 
----
-
-# Ecosystem Overview
-
-## HouseLens
-**From Unknowns to Insights**
-
-HouseLens helps **buyers and renters evaluate properties** before committing to a purchase or lease.
-
-Features include:
-
-- disclosure document analysis
-- township and permit verification
-- inspection recommendations by licensed professionals
-- property risk scoring
-- insurance risk detection
-- renovation legality checks
-- negotiation intelligence
-- repair cost estimation
-- rental compliance scanning
-- fraud and scam detection
-- HOA and condo risk analysis
-- neighborhood intelligence
-
-HouseLens ensures that **no property question goes unasked and no risk goes unseen.**
+Harassment, discrimination, or hostile behavior will not be tolerated.
 
 ---
 
-## TrustLens
-**Prepared Listings, Happy Buyers**
+# Ways to Contribute
 
-TrustLens helps **property owners and sellers prepare transparent listings** before bringing a property to market.
+There are many ways to help improve OpenProperty.
 
-Features include:
+## Development
 
-- AI-guided disclosure preparation
-- permit verification
-- inspection planning
-- contractor license verification
-- township compliance document requests
-- buyer question anticipation
-- listing transparency scoring
-- secure document vault for property records
-- transparency reports for potential buyers
+Developers can contribute by:
 
-TrustLens helps sellers create **complete, credible listings that build buyer trust.**
+* implementing new features
+* fixing bugs
+* improving performance
+* expanding data integrations
+* building UI components
+* improving security
 
----
+Primary technologies used in this project include:
 
-# Core Platform Principles
-
-## State-Law-First Analysis
-
-Every property evaluation begins with **location awareness**.
-
-The system determines:
-
-1. state property disclosure laws
-2. county regulations
-3. township permit requirements
-4. local zoning restrictions
-5. HOA or condominium regulations
-
-All AI recommendations are generated based on these legal frameworks.
+* Python
+* FastAPI
+* React
+* Next.js
+* TailwindCSS
+* PostgreSQL
 
 ---
 
-## Evidence-Based AI
+## AI and Data Analysis
 
-Every recommendation is supported by verifiable sources:
+AI and machine learning contributors can help improve:
 
-- public permit records
-- disclosure requirements
-- local building codes
-- inspection standards
-- insurance risk guidelines
-
-The platform prioritizes **traceable information over assumptions**.
+* disclosure document analysis
+* inspection recommendation logic
+* fraud detection models
+* risk scoring algorithms
+* property data extraction tools
 
 ---
 
-# Property Transparency ID
+## Legal and Compliance Research
 
-OpenProperty introduces a **Property Transparency ID** system.
+Real estate laws vary by location. Contributors can assist by helping build modules that include:
 
-Each property can receive a permanent transparency record containing:
+* state property disclosure laws
+* township permit rules
+* zoning restrictions
+* rental compliance requirements
+* HOA and condominium regulations
 
-- permit history
-- inspection records
-- disclosure documents
-- renovation documentation
-- compliance verification
-
-This functions similarly to a **vehicle history report, but for real estate.**
+These contributions are extremely valuable in making the system location-aware.
 
 ---
 
-# Transparency Passport
+## Documentation
 
-Sellers can generate a **Transparency Passport** that summarizes:
+Clear documentation helps the project grow.
 
-- permit verification
-- inspection reports
-- disclosure completeness
-- compliance status
-- transparency score
+You can contribute by improving:
 
-This report can be shared with buyers to improve confidence in a listing.
-
----
-
-# Technology Stack
-
-## Backend
-- Python
-- FastAPI
-
-## Frontend
-- React
-- Next.js
-- TailwindCSS
-
-## Database
-- PostgreSQL
-
-## AI Layer
-- Local LLM or OpenAI API
-
-Used for:
-
-- document analysis
-- disclosure evaluation
-- question generation
-- compliance recommendations
-- inspection planning
-- fraud detection
-
-## Data Collection
-- BeautifulSoup
-- Selenium
-
-Used for gathering public property records and permit databases.
-
-## Document Processing
-- Tesseract OCR
-
-Used to analyze uploaded:
-
-- disclosures
-- permits
-- inspection reports
-- contracts
-
-## Security
-- OAuth2 authentication
-- end-to-end encryption
-- encrypted document storage
+* installation guides
+* architecture documentation
+* developer onboarding materials
+* API documentation
+* user guides
 
 ---
 
-# Open Source Collaboration
+## Data Integrations
 
-OpenProperty is a community-driven project.
+OpenProperty relies on public data where available.
 
-Contributors can help expand:
+Helpful integrations include:
 
-- state disclosure law databases
-- township permit rule modules
-- inspection checklists
-- HOA analysis tools
-- fraud detection improvements
-- international property compliance modules
-
-Our goal is to build the **largest open real estate transparency knowledge base in the world.**
+* permit databases
+* property records
+* zoning maps
+* environmental hazard databases
+* public inspection records
 
 ---
 
-# License
+# Getting Started
 
-OpenProperty is licensed under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.
+1. Fork the repository.
+2. Create a new branch for your work.
+3. Make your changes.
+4. Test your code.
+5. Submit a pull request.
 
-This ensures that:
+Example workflow:
 
-- the software remains open source
-- improvements made to hosted versions must also be shared
-- the community benefits from all enhancements
+```
+git checkout -b feature/your-feature-name
+```
 
-See the `LICENSE` file for full details.
-
----
-
-# Contributing
-
-We welcome contributions from developers, legal researchers, real estate professionals, and open-data advocates.
-
-Ways to contribute:
-
-- code development
-- AI model improvements
-- state and local law modules
-- documentation
-- public data integrations
-- security auditing
-
-Please read **CONTRIBUTING.md** before submitting pull requests.
+Then commit your changes and open a pull request with a clear description.
 
 ---
 
-# Security
+# Pull Request Guidelines
 
-If you discover a security vulnerability, please report it responsibly through the process described in **SECURITY.md**.
+To help maintain quality and consistency:
 
-Do not open public issues for security vulnerabilities.
+* Keep pull requests focused on a single improvement
+* Include clear descriptions of the changes
+* Reference related issues when applicable
+* Follow existing project structure
+* Ensure the code builds successfully
 
----
-
-# Vision
-
-OpenProperty aims to become the **global standard for property transparency**.
-
-By combining open-source collaboration, AI-assisted analysis, and public records verification, we can create a world where:
-
-- buyers are protected
-- sellers are prepared
-- renters avoid scams
-- properties become fully transparent
+If your pull request introduces new features, please include documentation updates.
 
 ---
 
-# OpenProperty
+# Issue Reporting
 
-**Transparency for Every Home**
+If you find a bug or want to suggest an improvement:
+
+1. Search existing issues first
+2. Create a new issue if none exists
+3. Provide clear details and reproduction steps
+
+Good issue reports include:
+
+* description of the problem
+* expected behavior
+* steps to reproduce
+* screenshots or logs if applicable
+
+---
+
+# Security Issues
+
+If you discover a security vulnerability, **do not create a public issue**.
+
+Instead, report it according to the instructions in `SECURITY.md`.
+
+---
+
+# Licensing
+
+By contributing to OpenProperty, you agree that your contributions will be licensed under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.
+
+This ensures the project remains open and improvements are shared with the community.
+
+---
+
+# Project Vision
+
+OpenProperty aims to create the world's most transparent property intelligence system.
+
+By working together, contributors can help ensure that:
+
+* buyers are protected
+* sellers are prepared
+* renters avoid scams
+* properties become fully transparent
+
+Thank you for helping build **OpenProperty — Transparency for Every Home.**
