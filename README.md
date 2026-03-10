@@ -8,7 +8,7 @@ The platform empowers **buyers, renters, and sellers** by using AI-driven analys
 OpenProperty combines two primary applications:
 
 - **HouseLens** — Buyer and renter protection  https://codeberg.org/RoxanneA/HouseLens
-- **TrustLens** — Seller transparency and preparation  
+- **TrustLens** — Seller transparency and preparation  https://codeberg.org/RoxanneA/TrustLens
 
 Together they form a unified ecosystem that helps uncover risks, verify disclosures, and prepare complete property records.
 
