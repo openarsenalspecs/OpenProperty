@@ -149,7 +149,7 @@ feat: add OCR analysis for property disclosure forms
 
 ## 11. Attribution & License Compliance
 
-- All contributions must include attribution to **Roxanne Ardary** as outlined in `NOTICE.md`.
+- All contributions must include attribution to **Roxanne Ardary** as outlined in `notice.md`.
 - Code, documentation, or modules derived from OpenProperty must comply with **AGPL-3.0+** licensing.
 
 ---
