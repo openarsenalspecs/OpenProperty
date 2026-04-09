@@ -203,17 +203,21 @@ Our goal is to build the **largest open real estate transparency knowledge base 
 
 ---
 
-# License
+## License & Notice Requirements
 
-OpenProperty is licensed under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.
+OpenProperty is released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
+By contributing to this project, you agree that your contributions will also be released under this license.
 
-This ensures that:
+Please note the following:
 
-- the software remains open source
-- improvements made to hosted versions must also be shared
-- the community benefits from all enhancements
+- All contributions must comply with the **AGPL-3.0+** terms.  
+- Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.
+- The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.   
+  Any update that adds new contributors or modifies attribution should also update `notice.md`. 
+- When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.
 
-See the `LICENSE` file for full details.
+For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
 
 ---
 
