@@ -263,3 +263,6 @@ By combining open-source collaboration, AI-assisted analysis, and public records
 # OpenProperty
 
 **Transparency for Every Home**
+
+**Open Arsenal Hub**  
+[https://codeberg.org/RoxanneA/Open_Arsenal](https://codeberg.org/RoxanneA/Open_Arsenal)
