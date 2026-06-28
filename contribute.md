@@ -191,3 +191,6 @@ By working together, contributors can help ensure that:
 * properties become fully transparent
 
 Thank you for helping build **OpenProperty — Transparency for Every Home.**
+
+**Open Arsenal Hub**  
+[https://codeberg.org/RoxanneA/Open_Arsenal](https://codeberg.org/RoxanneA/Open_Arsenal)
