@@ -216,6 +216,7 @@ Our goal is to build the **largest open real estate transparency knowledge base 
 - **Specification Branding License (SBL)**
   - Attribution-free commercial deployment
   - Pricing based on scale, usage, and deployment scope
+  - [https://roxanneardary.com/openproperty/](https://roxanneardary.com/openproperty/)
 
 ---
 
