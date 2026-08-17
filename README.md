@@ -1,5 +1,6 @@
 # OpenProperty Specification
 **Transparency for Every Home**
+- HTML Mirror:  [https://roxanneardary.com/openproperty-specification/](https://roxanneardary.com/openproperty-specification/)
 
 ---
 
