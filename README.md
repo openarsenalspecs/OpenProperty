@@ -648,7 +648,7 @@ Developers shall be able to create:
 
 Extensions shall not require unnecessary modification of the OpenProperty core.
 
-# Specialized Applications
+# Premium Applications
 
 ## HouseLens
 
