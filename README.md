@@ -668,6 +668,8 @@ HouseLens shall focus on:
 - Risk analysis
 - Transaction preparation
 
+[https://roxanneardary.com/houselens/](https://roxanneardary.com/houselens/)  
+
 ## TrustLens
 
 TrustLens shall provide the seller and property owner experience within the OpenProperty ecosystem.
@@ -684,6 +686,8 @@ TrustLens shall help users:
 - Identify potential compliance issues
 - Improve listing transparency
 - Prepare a property for due diligence
+
+[https://roxanneardary.com/trustlens/](https://roxanneardary.com/trustlens/)  
 
 # Optional Plugin Modules
 
